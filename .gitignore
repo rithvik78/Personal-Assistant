@@ -1,0 +1,8 @@
+*.pyc
+__pycache__/
+.env
+calendar_data.json
+.DS_Store
+env/
+.jupyter/
+.ipynb_checkpoints/

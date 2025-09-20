@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "calendar": {
+      "command": "python",
+      "args": ["mcp_servers/calendar_server.py"],
+      "cwd": "/Users/rithvik/Downloads/Agentic"
+    },
+    "weather": {
+      "command": "python",
+      "args": ["mcp_servers/weather_server.py"],
+      "cwd": "/Users/rithvik/Downloads/Agentic"
+    },
+    "news": {
+      "command": "python",
+      "args": ["mcp_servers/news_server.py"],
+      "cwd": "/Users/rithvik/Downloads/Agentic"
+    }
+  }
+}
